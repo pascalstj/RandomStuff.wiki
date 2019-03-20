@@ -1,1 +1,3 @@
-Welcome to the RandomStuff wiki!
+# Random stuff
+
+[Q&A](https://github.com/pascalstj/RandomStuff/wiki/Q&A)
