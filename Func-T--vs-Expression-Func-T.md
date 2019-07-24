@@ -27,7 +27,7 @@ Exemple pour merger du code entre un Func et un Expression of Func. C'est pas pa
 
     public sealed class EnumerableCode : GenericCode<IEnumerable<PoCo>, Func<PoCo, bool>>
     {
-        #region Overrides of GenericCode<IEnumerable<Media>,Func<Media>>
+        #region Overrides of GenericCode<IEnumerable<PoCo>,Func<Poco>>
 
         protected override Func<PoCo, bool> DoCondition1( IEnumerable<PoCo> source, int id ) => x => x.Id == id;
         protected override Func<PoCo, bool> DoCondition2( IEnumerable<PoCo> source, string titre ) => x => x.Titre.IndexOf( titre, StringComparison.OrdinalIgnoreCase ) != -1;
